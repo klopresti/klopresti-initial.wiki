@@ -1,0 +1,1 @@
+<img src="images/logo_stargazers.svg" width="48">
